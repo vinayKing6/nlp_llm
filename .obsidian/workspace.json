@@ -4,24 +4,90 @@
     "type": "split",
     "children": [
       {
-        "id": "191cd99053000e7d",
+        "id": "a5af27d498aa450d",
         "type": "tabs",
         "children": [
           {
-            "id": "d75db45a19454abb",
+            "id": "2954094b08824b73",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "stanford_cs224N/Lec2 Word Vectors.md",
+                "file": "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec2 Word Vectors"
+              "title": "Lec4 Backpropagation and Neural Network Basics"
+            }
+          },
+          {
+            "id": "9076bd3c47b9d0de",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "RoadMap.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "RoadMap"
+            }
+          },
+          {
+            "id": "f60b933a17780afc",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "stanford_cs224N/阅读材料/slides/gradient-notes.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "gradient-notes"
+            }
+          },
+          {
+            "id": "1c61bdfc0145238c",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "cs224n-2026-lecture03-neuralnets"
+            }
+          },
+          {
+            "id": "e506a4a8786ddf1a",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "cs224n-2019-notes03-neuralnets"
+            }
+          },
+          {
+            "id": "9ebc3991aab2057e",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "textbook/speech_and_language_processing.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "speech_and_language_processing"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -78,7 +144,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 225.50152206420898
+    "width": 200
   },
   "right": {
     "id": "1899fdcc80948f88",
@@ -94,7 +160,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture02-wordvecs.pdf",
+                "file": "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +170,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "cs224n-2026-lecture02-wordvecs 的反向链接列表"
+              "title": "cs224n-2026-lecture03-neuralnets 的反向链接列表"
             }
           },
           {
@@ -155,13 +221,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "stanford_cs224N/Lec2 Word Vectors.md",
+                "file": "RoadMap.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec2 Word Vectors 的大纲"
+              "title": "RoadMap 的大纲"
             }
           }
         ],
@@ -169,7 +235,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 205.5
+    "width": 242.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,35 +249,39 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "d75db45a19454abb",
+  "active": "9076bd3c47b9d0de",
   "lastOpenFiles": [
-    "stanford_cs224N/assignments/Assignment1/HW1 Exploring Word Vectors.md",
-    "stanford_cs224N/assignments/Assignment1/README.md",
-    "stanford_cs224N/assignments/Assignment1/imgs/svd.png",
+    "知识点总结.md",
+    "stanford_cs224N/斯坦福CS224N学习日志.md",
+    "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
+    "学习日志",
+    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf",
+    "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf",
+    "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf",
+    "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf.crdownload",
+    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf.crdownload",
+    "images/Pasted image 20260615151818.png",
+    "images/Pasted image 20260615151505.png",
+    "images/Pasted image 20260615151141.png",
+    "textbook/speech_and_language_processing.pdf",
+    "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf",
+    "images/Pasted image 20260615145402.png",
+    "RoadMap.canvas",
+    "stanford_cs224N/Lec2 Word Vectors.md",
+    "images/Pasted image 20260613142215.png",
     "stanford_cs224N/Lec3 Python Review.md",
+    "stanford_cs224N/Introduction.md",
+    "stanford_cs224N/assignments/Assignment1/HW1 Exploring Word Vectors.md",
+    "stanford_cs224N/assignments/Assignment1/imgs/question2.4.png",
+    "stanford_cs224N/assignments/Assignment1/imgs/download.png",
+    "stanford_cs224N/阅读材料/slides/cs224n_winter2023_lecture1_notes_draft.pdf",
     "stanford_cs224N/assignments/Assignment1/imgs/question_2.1.png",
+    "未命名.base",
     "stanford_cs224N/assignments/Assignment1/imgs/question_1.5.png",
     "stanford_cs224N/assignments/Assignment1/imgs/question_1.4_test.png",
-    "stanford_cs224N/assignments/Assignment1/imgs/inner_product.png",
-    "stanford_cs224N/assignments/Assignment1/imgs",
-    "stanford_cs224N/assignments/Assignment1/exploring_word_vectors.ipynb",
-    "stanford_cs224N/assignments/Assignment1/env.yml",
-    "stanford_cs224N/assignments/Assignment1",
-    "stanford_cs224N/assignments/student",
-    "stanford_cs224N/assignments/a1.zip",
-    "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
-    "stanford_cs224N/Lec2 Word Vectors.md",
-    "stanford_cs224N/Introduction.md",
-    "stanford_cs224N/阅读材料/slides/2024 CS224N Python Review Session Slides.pptx.pdf",
+    "6.pdf.md",
+    "stanford_cs224N/assignments/Assignment1/README.md",
     "stanford_cs224N/Lec1 History of NLP.md",
-    "stanford_cs224N/阅读材料/slides/cs224n-2019-notes02-wordvecs2.pdf",
-    "stanford_cs224N/阅读材料/slides/cs224n_winter2023_lecture1_notes_draft.pdf",
-    "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture02-wordvecs.pdf",
-    "images/Pasted image 20260516154943.png",
-    "images/Pasted image 20260516154524.png",
-    "images/Pasted image 20260516153817.png",
-    "images/Pasted image 20260516153404.png",
-    "images/Pasted image 20260516151919.png",
     "欢迎.md"
   ]
 }

@@ -9,6 +9,8 @@ date: 2026-05-16
 [[cs224n-2026-lecture02-wordvecs.pdf]]
 [[cs224n_winter2023_lecture1_notes_draft.pdf]]
 [[cs224n-2019-notes02-wordvecs2.pdf]]
+可以不用看以上这些内容，都在笔记里
+
 Suggested Readings:
 1. [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf) (original word2vec paper)
 2. [Distributed Representations of Words and Phrases and their Compositionality](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf) (negative sampling paper)
@@ -21,8 +23,22 @@ Additional Readings:
 2. [Linear Algebraic Structure of Word Senses, with Applications to Polysemy](https://transacl.org/ojs/index.php/tacl/article/viewFile/1346/320)
 3. [On the Dimensionality of Word Embedding](https://papers.nips.cc/paper/7368-on-the-dimensionality-of-word-embedding.pdf)
 
+论文最好读一下
 # 如何表达一个词的含义？
 
+建议阅读
+
+> Words and Tokens
+
+[[speech_and_language_processing.pdf#page=12&selection=19,0,19,16|speech_and_language_processing, 页面 12]]
+
+> Embedding
+
+[[speech_and_language_processing.pdf#page=104&selection=16,0,16,9|speech_and_language_processing, 页面 104]]
+
+> N-gram Language Models
+
+[[speech_and_language_processing.pdf#page=46&selection=22,0,22,21|speech_and_language_processing, 页面 46]]
 ## **Meaning**
 
 - 词语、短语等所代表的含义。 _(The idea that is represented by a word, phrase, etc.)_
@@ -94,7 +110,7 @@ Zuko makes the drink for his uncle.
     
 - 无法用于准确计算词语相似度。
 
-# one-hot编码
+# one-hot 编码
 
 在传统 NLP 中，我们将词视为离散符号：例如 hotel（酒店）、conference（会议）、motel（汽车旅馆）——这被称为**局部表示**（localist representation）。
 
@@ -163,6 +179,16 @@ $$v_{\text{tea}} = \begin{bmatrix} 0 \\ 0 \\ 1 \\ \vdots \\ 1 \end{bmatrix} \beg
 
 ![[Pasted image 20260514154643.png]]
 # Word vectors
+
+建议阅读：
+
+> Logistic Regression and Text Classification
+
+[[speech_and_language_processing.pdf#page=70&selection=19,0,20,13|speech_and_language_processing, 页面 70]]
+
+> Neural Network
+
+[[speech_and_language_processing.pdf#page=128&selection=19,0,19,14|speech_and_language_processing, 页面 128]]
 
 我们将为每个单词构建一个**稠密向量**（dense vector），通过精心选择，使该向量与出现在相似上下文中的单词向量具有相似性；我们使用**向量点积**（标量积）来衡量这种相似度。
 
@@ -601,6 +627,8 @@ $$\nabla_{\theta} J_t(\theta) = \begin{bmatrix} 0 \\ \vdots \\ \nabla_{v_{like}}
         
 ## 经典方法：对矩阵 X 进行降维 (HW1)
 
+学习SVD: [[SVD.pdf]] PCA：[[PCA.pdf]] [[PCA_2.pdf]]
+
 对共现矩阵 $X$ 进行**奇异值分解（SVD）**，该方法将矩阵 $X$ 分解为 $U \Sigma V^T$，其中 $U$ 和 $V$ 是单位正交矩阵（即列向量两两正交且模长为 1）。
 
 $$X = U \Sigma V^T$$
@@ -612,7 +640,7 @@ $$X = U \Sigma V^T$$
     
 - **$V^T$ ($n \times n$)：** **右奇异向量矩阵**（$V$ 的转置）。它的行向量同样是标准正交基。在几何上，它代表了另一种**旋转**。
 
-- **操作：** 仅保留前 $k$ 个最大的奇异值（奇异值按大小排列在 $\Sigma$ 矩阵的对角线上），以实现泛化。(具体怎么做的问gpt吧，还挺好算的)
+- **操作：** 仅保留前 $k$ 个最大的奇异值（奇异值按大小排列在 $\Sigma$ 矩阵的对角线上），以实现泛化。
     
 - **数学意义：** $\hat{X}$ 是在最小二乘法意义下对 $X$ 的**最佳秩-$k$ 近似**。
     
@@ -657,7 +685,7 @@ $$X = U \Sigma V^T$$
 # GloVe (Global Vectors for Word Representation)
 
 原论文：
-GloVe: Global Vectors for Word Representation](http://nlp.stanford.edu/pubs/glove.pdf) (original GloVe paper)
+GloVe: Global Vectors for Word Representation (http://nlp.stanford.edu/pubs/glove.pdf) (original GloVe paper)
 
 GloVe 模型由一个加权最小二乘模型（Weighted Least Squares Model）组成，它通过对全局词-词共现计数进行训练，从而有效地利用了统计信息。该模型生成了一个具有显著子结构（meaningful sub-structure）的词向量空间。它在词类比任务上表现出了顶尖水平（state-of-the-art），并在多个单词相似度任务中优于其他方法。
 
