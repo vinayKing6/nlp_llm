@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2954094b08824b73",
+            "id": "6f2db0263e20132f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,68 +22,17 @@
             }
           },
           {
-            "id": "9076bd3c47b9d0de",
+            "id": "8f156d0f2fb31b52",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "RoadMap.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "project/minimind.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "RoadMap"
-            }
-          },
-          {
-            "id": "f60b933a17780afc",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "stanford_cs224N/阅读材料/slides/gradient-notes.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "gradient-notes"
-            }
-          },
-          {
-            "id": "1c61bdfc0145238c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "cs224n-2026-lecture03-neuralnets"
-            }
-          },
-          {
-            "id": "e506a4a8786ddf1a",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "cs224n-2019-notes03-neuralnets"
-            }
-          },
-          {
-            "id": "9ebc3991aab2057e",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "textbook/speech_and_language_processing.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "speech_and_language_processing"
+              "icon": "lucide-file",
+              "title": "minimind"
             }
           }
         ],
@@ -144,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 267.50271224975586
   },
   "right": {
     "id": "1899fdcc80948f88",
@@ -221,13 +170,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "RoadMap.canvas",
+                "file": "project/minimind.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "RoadMap 的大纲"
+              "title": "minimind 的大纲"
             }
           }
         ],
@@ -235,7 +184,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 242.5
+    "width": 220.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,39 +198,44 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "9076bd3c47b9d0de",
+  "active": "4cf6ef0fb2c98171",
   "lastOpenFiles": [
-    "知识点总结.md",
-    "stanford_cs224N/斯坦福CS224N学习日志.md",
     "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
-    "学习日志",
-    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf",
+    "project/minimind.md",
+    "未命名",
+    "stanford_cs224N/Introduction.md",
+    "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf",
+    "大模型面经.md",
+    "stanford_cs224N/Lec3 Python Review.md",
+    "stanford_cs224N/Lec2 Word Vectors.md",
     "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf",
+    "images/Pasted image 20260814194010.png",
+    "images/Pasted image 20260814194000.png",
+    "images/Pasted image 20260814193950.png",
+    "images/Pasted image 20260814193940.png",
+    "images/Pasted image 20260814193930.png",
+    "images/Pasted image 20260814193920.png",
+    "images/Pasted image 20260814193910.png",
+    "images/Pasted image 20260814193900.png",
+    "images/Pasted image 20260814193850.png",
+    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf",
+    "images/Pasted image 20260814193840.png",
+    "stanford_cs224N/斯坦福CS224N学习日志.md",
+    "textbook/speech_and_language_processing.pdf",
+    "大模型知识点&学习路线.md",
+    "多模态面经.md",
+    "project",
+    "多模态知识点&学习路径.md",
+    "知识点总结.md",
+    "RoadMap.canvas",
     "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf",
+    "stanford_cs224N/Lec1 History of NLP.md",
+    "学习日志",
     "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf.crdownload",
     "stanford_cs224N/阅读材料/slides/gradient-notes.pdf.crdownload",
-    "images/Pasted image 20260615151818.png",
-    "images/Pasted image 20260615151505.png",
-    "images/Pasted image 20260615151141.png",
-    "textbook/speech_and_language_processing.pdf",
-    "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf",
-    "images/Pasted image 20260615145402.png",
-    "RoadMap.canvas",
-    "stanford_cs224N/Lec2 Word Vectors.md",
-    "images/Pasted image 20260613142215.png",
-    "stanford_cs224N/Lec3 Python Review.md",
-    "stanford_cs224N/Introduction.md",
     "stanford_cs224N/assignments/Assignment1/HW1 Exploring Word Vectors.md",
-    "stanford_cs224N/assignments/Assignment1/imgs/question2.4.png",
-    "stanford_cs224N/assignments/Assignment1/imgs/download.png",
-    "stanford_cs224N/阅读材料/slides/cs224n_winter2023_lecture1_notes_draft.pdf",
-    "stanford_cs224N/assignments/Assignment1/imgs/question_2.1.png",
-    "未命名.base",
-    "stanford_cs224N/assignments/Assignment1/imgs/question_1.5.png",
-    "stanford_cs224N/assignments/Assignment1/imgs/question_1.4_test.png",
     "6.pdf.md",
     "stanford_cs224N/assignments/Assignment1/README.md",
-    "stanford_cs224N/Lec1 History of NLP.md",
     "欢迎.md"
   ]
 }
