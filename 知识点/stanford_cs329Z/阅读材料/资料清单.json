@@ -1,0 +1,1191 @@
+{
+  "source": "https://cs329z.stanford.edu/",
+  "collected_on": "2026-11-01",
+  "lectures": [
+    {
+      "number": 1,
+      "title": "Introduction — What Are Agentic Systems?",
+      "date": "Wed Sep 23",
+      "description": "Course logistics, a brief history of agents, and the anatomy of an agent: LLM core, reasoning, memory, tools, and environment. Compound AI systems and workflows vs. agents, plus the key challenges of reliability, training, safety, and evaluation.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+          "local": "阅读材料/slides/lecture01.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Zaharia et al. \"The Shift from Models to Compound AI Systems.\" BAIR Blog (2024).",
+          "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/",
+          "local": "阅读材料/web/L01-The-Shift-from-Models-to-Compound-AI-Systems-Edge.html",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-02"
+        },
+        {
+          "title": "Weng. \"LLM Powered Autonomous Agents.\" Lil'Log (2023).",
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+          "local": "阅读材料/web/L01-LLM-Powered-Autonomous-Agents-Edge.html",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-02"
+        },
+        {
+          "title": "Kapoor et al. \"AI Agents That Matter.\" TMLR (2025).",
+          "url": "https://arxiv.org/abs/2407.01502",
+          "local": "阅读材料/papers/L01-AI-Agents-That-Matter.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-02"
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 2,
+      "title": "LLMs for Builders",
+      "date": "Mon Sep 28",
+      "description": "Language model internals for agent builders: decoding strategies, transformer attention (including linear and hybrid) and context length, the pretraining-to-post-training pipeline, inference and test-time scaling, structured I/O and constrained decoding, and context engineering.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture02.pdf",
+          "downloaded": false,
+          "error": "Edge: NET::ERR_CERT_AUTHORITY_INVALID (2026-11-03)"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Vaswani et al. \"Attention Is All You Need.\" NeurIPS (2017).",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "local": "阅读材料/papers/L02-Attention-Is-All-You-Need.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_on": "2026-11-03",
+          "downloaded_via": "Microsoft Edge"
+        },
+        {
+          "title": "Katharopoulos et al. \"Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.\" ICML (2020).",
+          "url": "https://arxiv.org/abs/2006.16236",
+          "local": "阅读材料/papers/L02-Transformers-are-RNNs-Fast-Autoregressive-Transformers-with-Linear-Attention.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_on": "2026-11-03",
+          "downloaded_via": "Microsoft Edge"
+        },
+        {
+          "title": "Rajasekaran et al. \"Effective Context Engineering for AI Agents.\" Anthropic (2025).",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "local": "阅读材料/web/L02-Effective-Context-Engineering-for-AI-Agents-Edge.html",
+          "additional": false,
+          "resolved_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "downloaded": true,
+          "downloaded_on": "2026-11-03",
+          "downloaded_via": "Microsoft Edge"
+        }
+      ],
+      "code": [],
+      "note": "Lec2 LLMs for Builders.md",
+      "checked_on": "2026-11-03"
+    },
+    {
+      "number": 3,
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "date": "Wed Sep 30",
+      "description": "Why retrieval helps, then the RAG pipeline end to end: indexing (chunking, contextual retrieval, RAPTOR, HNSW), retrievers from BM25 and DPR to hybrid search, reranking, and ColBERT, agentic RAG (Self-RAG, Search-R1), and common failure modes. Plus a course project overview.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture03.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Lewis et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.\" NeurIPS (2020).",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "local": "阅读材料/papers/L03-Retrieval-Augmented-Generation-for-Knowledge-Intensive-NLP-Tasks.pdf",
+          "additional": false
+        },
+        {
+          "title": "Karpukhin et al. \"Dense Passage Retrieval for Open-Domain Question Answering.\" EMNLP (2020).",
+          "url": "https://arxiv.org/abs/2004.04906",
+          "local": "阅读材料/papers/L03-Dense-Passage-Retrieval-for-Open-Domain-Question-Answering.pdf",
+          "additional": false
+        },
+        {
+          "title": "Khattab & Zaharia. \"ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.\" SIGIR (2020).",
+          "url": "https://arxiv.org/abs/2004.12832",
+          "local": "阅读材料/papers/L03-ColBERT-Efficient-and-Effective-Passage-Search-via-Contextualized-Late-Interaction-over-BERT.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 4,
+      "title": "Tool Use & Function Calling",
+      "date": "Mon Oct 5",
+      "description": "Why LLMs need tools and how they learn to use them: Toolformer, scaling to thousands of APIs with Gorilla and ToolLLM, standard interfaces from REST to function calling to MCP, evaluating tool use with BFCL, ToolBench, and τ-bench, and common failure modes.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
+          "local": "阅读材料/slides/lecture04.pdf",
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-07"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Schick et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools.\" NeurIPS (2023).",
+          "url": "https://arxiv.org/abs/2302.04761",
+          "local": "阅读材料/papers/L04-Toolformer-Language-Models-Can-Teach-Themselves-to-Use-Tools.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-07"
+        },
+        {
+          "title": "Patil et al. \"Gorilla: Large Language Model Connected with Massive APIs.\" NeurIPS (2024).",
+          "url": "https://arxiv.org/abs/2305.15334",
+          "local": "阅读材料/papers/L04-Gorilla-Large-Language-Model-Connected-with-Massive-APIs.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-07"
+        },
+        {
+          "title": "Model Context Protocol Specification, revision 2025-06-18. modelcontextprotocol.io (2025).",
+          "url": "https://modelcontextprotocol.io/specification/2025-06-18",
+          "local": "阅读材料/web/L04-Model-Context-Protocol-Specification-2025-06-18-Edge.html",
+          "additional": false,
+          "previous_local": "阅读材料/web/L04-Model-Context-Protocol-Specification-revision-2025-06-18-modelcontextprotocol-io-2025.html",
+          "downloaded": true,
+          "downloaded_via": "Microsoft Edge",
+          "downloaded_on": "2026-11-07"
+        }
+      ],
+      "code": [],
+      "note": "Lec4 Tool Use & Function Calling.md",
+      "checked_on": "2026-11-07"
+    },
+    {
+      "number": 5,
+      "title": "Frameworks & Orchestration",
+      "date": "Wed Oct 7",
+      "description": "The data, system, and evals pillars of agent engineering, with live demos of DSPy (signatures, modules, optimizers) and LangGraph (state, nodes, edges). A tour of open-source agent harnesses (mini-SWE-agent, OpenHands, Pi), durable orchestration with Temporal, observability tooling, and best practices.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture05.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Khattab et al. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" ICLR (2024).",
+          "url": "https://arxiv.org/abs/2310.03714",
+          "local": "阅读材料/papers/L05-DSPy-Compiling-Declarative-Language-Model-Calls-into-Self-Improving-Pipelines.pdf",
+          "additional": false
+        },
+        {
+          "title": "LangChain. \"LangGraph Overview.\" LangChain Docs.",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "local": "阅读材料/web/L05-LangGraph-Overview.html",
+          "additional": false
+        },
+        {
+          "title": "Arena.ai. \"HarnessTax: How Much Does the Harness Matter for Coding Agents?\" Arena Blog (2026).",
+          "url": "https://arena.ai/blog/coding-agents-harness-tax",
+          "local": "阅读材料/web/L05-HarnessTax-How-Much-Does-the-Harness-Matter-for-Coding-Agents.html",
+          "additional": false
+        }
+      ],
+      "code": [
+        {
+          "url": "https://github.com/cs329z/lecture5-frameworks",
+          "title": "Code"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Agent Design Patterns & Scaffolds",
+      "date": "Mon Oct 12",
+      "description": "Workflows vs. agents and the design patterns for each: five composable workflow patterns, reasoning and acting patterns (ReAct, Reflexion, CodeAct, ReWOO), and context-management patterns (event logs, compaction, observation masking, context isolation). Case study of the Pi harness.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf",
+          "local": "阅读材料/slides/lecture06.pdf",
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Yao et al. \"ReAct: Synergizing Reasoning and Acting in Language Models.\" ICLR (2023).",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "local": "阅读材料/papers/L06-ReAct-Synergizing-Reasoning-and-Acting-in-Language-Models.pdf",
+          "additional": false,
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge"
+        },
+        {
+          "title": "Schluntz & Zhang. \"Building Effective AI Agents.\" Anthropic (2024).",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "local": "阅读材料/web/L06-Building-Effective-AI-Agents-Edge.html",
+          "additional": false,
+          "previous_local": "阅读材料/web/L06-Building-Effective-AI-Agents.html",
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge",
+          "resolved_url": "https://www.anthropic.com/research/building-effective-agents",
+          "format": "网页，全部",
+          "resources": "阅读材料/web/L06-Building-Effective-AI-Agents-Edge_files"
+        },
+        {
+          "title": "LangChain. \"Context Engineering.\" LangChain Blog (2025).",
+          "url": "https://www.langchain.com/blog/context-engineering-for-agents",
+          "local": "阅读材料/web/L06-Context-Engineering-Edge.html",
+          "additional": false,
+          "previous_local": "阅读材料/web/L06-Context-Engineering.html",
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge",
+          "format": "网页，全部",
+          "resources": "阅读材料/web/L06-Context-Engineering-Edge_files"
+        },
+        {
+          "title": "Shinn et al. \"Reflexion: Language Agents with Verbal Reinforcement Learning.\" NeurIPS (2023).",
+          "url": "https://arxiv.org/abs/2303.11366",
+          "local": "阅读材料/papers/L06-Reflexion-Language-Agents-with-Verbal-Reinforcement-Learning.pdf",
+          "additional": true,
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge"
+        },
+        {
+          "title": "Wang et al. \"Executable Code Actions Elicit Better LLM Agents.\" ICML (2024).",
+          "url": "https://arxiv.org/abs/2402.01030",
+          "local": "阅读材料/papers/L06-Executable-Code-Actions-Elicit-Better-LLM-Agents.pdf",
+          "additional": true,
+          "downloaded": true,
+          "downloaded_on": "2026-11-08",
+          "downloaded_via": "Microsoft Edge"
+        }
+      ],
+      "code": [],
+      "note": "Lec6 Agent Design Patterns & Scaffolds.md",
+      "checked_on": "2026-11-08"
+    },
+    {
+      "number": 7,
+      "title": "Agent Memory Architectures",
+      "date": "Wed Oct 14",
+      "description": "Why agents need memory and the four types (working, episodic, semantic, procedural). Four architecture patterns: skill libraries, tiered hierarchies like MemGPT, reflective consolidation, and memory maintenance. Memory benchmarks and open problems in forgetting, privacy, and over-personalization.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture07.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Sumers et al. \"Cognitive Architectures for Language Agents.\" TMLR (2024).",
+          "url": "https://arxiv.org/abs/2309.02427",
+          "local": "阅读材料/papers/L07-Cognitive-Architectures-for-Language-Agents.pdf",
+          "additional": false
+        },
+        {
+          "title": "Packer et al. \"MemGPT: Towards LLMs as Operating Systems.\" arXiv (2023).",
+          "url": "https://arxiv.org/abs/2310.08560",
+          "local": "阅读材料/papers/L07-MemGPT-Towards-LLMs-as-Operating-Systems.pdf",
+          "additional": false
+        },
+        {
+          "title": "Park et al. \"Generative Agents: Interactive Simulacra of Human Behavior.\" UIST (2023).",
+          "url": "https://arxiv.org/abs/2304.03442",
+          "local": "阅读材料/papers/L07-Generative-Agents-Interactive-Simulacra-of-Human-Behavior.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 8,
+      "title": "Multi-Agent Systems",
+      "date": "Mon Oct 19",
+      "description": "When to use single vs. multi-agent systems and how to build them: orchestration patterns (orchestrator, swarm, hybrid), communication through handoffs, message boards, and the A2A protocol, and coordination infrastructure (task ledgers, shared memory, worktree isolation). Why multi-agent systems fail.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture08.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Wu et al. \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation.\" COLM (2024).",
+          "url": "https://arxiv.org/abs/2308.08155",
+          "local": "阅读材料/papers/L08-AutoGen-Enabling-Next-Gen-LLM-Applications-via-Multi-Agent-Conversation.pdf",
+          "additional": false
+        },
+        {
+          "title": "Cemri et al. \"Why Do Multi-Agent LLM Systems Fail?\" NeurIPS Datasets & Benchmarks (2025).",
+          "url": "https://arxiv.org/abs/2503.13657",
+          "local": "阅读材料/papers/L08-Why-Do-Multi-Agent-LLM-Systems-Fail.pdf",
+          "additional": false
+        },
+        {
+          "title": "Kim et al. \"Towards a Science of Scaling Agent Systems.\" arXiv (2025).",
+          "url": "https://arxiv.org/abs/2512.08296",
+          "local": "阅读材料/papers/L08-Towards-a-Science-of-Scaling-Agent-Systems.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 9,
+      "title": "Optimization",
+      "date": "Wed Oct 21",
+      "description": "When optimization pays off and how to do it: context optimization (bootstrapped few-shot, MIPROv2, OPRO, TextGrad, GEPA), weight optimization (SFT on agent rollouts, RL with PPO and GRPO, on-policy distillation), agents as optimizers (Darwin Gödel Machine, autoresearch), and when to optimize prompts vs. weights.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture09.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture09.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Agrawal et al. \"GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning.\" ICLR (2026).",
+          "url": "https://arxiv.org/abs/2507.19457",
+          "local": "阅读材料/papers/L09-GEPA-Reflective-Prompt-Evolution-Can-Outperform-Reinforcement-Learning.pdf",
+          "additional": false
+        },
+        {
+          "title": "Opsahl-Ong et al. \"Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs.\" EMNLP (2024).",
+          "url": "https://arxiv.org/abs/2406.11695",
+          "local": "阅读材料/papers/L09-Optimizing-Instructions-and-Demonstrations-for-Multi-Stage-Language-Model-Programs.pdf",
+          "additional": false
+        },
+        {
+          "title": "Shao et al. \"DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.\" arXiv (2024).",
+          "url": "https://arxiv.org/abs/2402.03300",
+          "local": "阅读材料/papers/L09-DeepSeekMath-Pushing-the-Limits-of-Mathematical-Reasoning-in-Open-Language-Models.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 10,
+      "title": "📺 Guest Lecture: Terminal-Bench",
+      "date": "Mon Oct 26",
+      "description": "Ryan Marten and Alex Shaw (Laude Institute), co-creators of Terminal-Bench, on benchmarking how well AI agents accomplish real-world tasks in a terminal environment.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture10.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Terminal-Bench project site (leaderboard, tasks, and harness).",
+          "url": "https://www.tbench.ai/",
+          "local": "阅读材料/web/L10-Terminal-Bench-project-site-leaderboard-tasks-and-harness.html",
+          "additional": false
+        },
+        {
+          "title": "Merrill et al. \"Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.\" ICLR (2026).",
+          "url": "https://arxiv.org/abs/2601.11868",
+          "local": "阅读材料/papers/L10-Terminal-Bench-Benchmarking-Agents-on-Hard-Realistic-Tasks-in-Command-Line-Interfaces.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 11,
+      "title": "What Data Do Agents Need?",
+      "date": "Wed Oct 28",
+      "description": "Traces, demonstrations, and feedback, data for optimization vs. evaluation, data flywheels, synthetic data generation, and collecting data from human-agent interaction.",
+      "slides": [
+        {
+          "url": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf",
+          "local": "阅读材料/slides/cs329z-2026-lecture11.pdf"
+        }
+      ],
+      "readings": [
+        {
+          "title": "Shankar. \"Data Flywheels for LLM Applications.\" (2024).",
+          "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/",
+          "local": "阅读材料/web/L11-Data-Flywheels-for-LLM-Applications.html",
+          "additional": false
+        },
+        {
+          "title": "Tan et al. \"Large Language Models for Data Annotation and Synthesis: A Survey.\" EMNLP (2024).",
+          "url": "https://aclanthology.org/2024.emnlp-main.54/",
+          "local": "阅读材料/papers/L11-Large-Language-Models-for-Data-Annotation-and-Synthesis-A-Survey.pdf",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 12,
+      "title": "Data Selection & Quality",
+      "date": "Mon Nov 2",
+      "description": "Finding maximally informative data, filtering and selection strategies, tiny-but-targeted benchmarks, annotation practices, quality assessment, and building datasets from agent traces.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Yang et al. \"SWE-smith: Scaling Data for Software Engineering Agents.\" NeurIPS D&B (2025).",
+          "url": "https://arxiv.org/abs/2504.21798",
+          "local": "阅读材料/papers/L12-SWE-smith-Scaling-Data-for-Software-Engineering-Agents.pdf",
+          "additional": false
+        },
+        {
+          "title": "Shankar et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation with Human Preferences.\" UIST (2024).",
+          "url": "https://arxiv.org/abs/2404.12272",
+          "local": "阅读材料/papers/L12-Who-Validates-the-Validators-Aligning-LLM-Assisted-Evaluation-with-Human-Preferences.pdf",
+          "additional": false
+        },
+        {
+          "title": "Zhou et al. \"LIMA: Less Is More for Alignment.\" NeurIPS (2023).",
+          "url": "https://arxiv.org/abs/2305.11206",
+          "local": "阅读材料/papers/L12-LIMA-Less-Is-More-for-Alignment.pdf",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 13,
+      "title": "Evaluation Fundamentals & Benchmark Design",
+      "date": "Wed Nov 4",
+      "description": "Why evals are hard, the 4-tuple framework (request, environment, stopping criteria, scorer), designing each component, properties of good benchmarks, realistic scaffolding, and reliability dimensions.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Zhu et al. \"Establishing Best Practices for Building Rigorous Agentic Benchmarks.\" (2025).",
+          "url": "https://arxiv.org/abs/2507.02825",
+          "local": "阅读材料/papers/L13-Establishing-Best-Practices-for-Building-Rigorous-Agentic-Benchmarks.pdf",
+          "additional": false
+        },
+        {
+          "title": "Press. \"How to Build Good Language Modeling Benchmarks.\" (2024).",
+          "url": "https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/",
+          "local": "阅读材料/web/L13-How-to-Build-Good-Language-Modeling-Benchmarks.html",
+          "additional": true
+        },
+        {
+          "title": "Polo et al. \"tinyBenchmarks: Evaluating LLMs with Fewer Examples.\" ICML (2024).",
+          "url": "https://arxiv.org/abs/2402.14992",
+          "local": "阅读材料/papers/L13-tinyBenchmarks-Evaluating-LLMs-with-Fewer-Examples.pdf",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 14,
+      "title": "📺 Fireside Chat with Andrew Ng",
+      "date": "Mon Nov 9",
+      "description": "A fireside chat with Andrew Ng, hosted by Diyi Yang. Professor Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and a Professor of Computer Science at Stanford.",
+      "slides": [],
+      "readings": [],
+      "code": []
+    },
+    {
+      "number": 15,
+      "title": "LLM-as-Judge & Evaluation Infrastructure",
+      "date": "Wed Nov 11",
+      "description": "The three grader types, designing judge prompts, known biases, pairwise vs. pointwise evaluation, non-determinism metrics (pass@k vs. pass^k), harness design, and Anthropic's 8-step roadmap.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Grace et al. \"Demystifying Evals for AI Agents.\" Anthropic (2026).",
+          "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+          "local": "阅读材料/web/L15-Demystifying-Evals-for-AI-Agents.html",
+          "additional": false
+        },
+        {
+          "title": "Zheng et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS (2023).",
+          "url": "https://arxiv.org/abs/2306.05685",
+          "local": "阅读材料/papers/L15-Judging-LLM-as-a-Judge-with-MT-Bench-and-Chatbot-Arena.pdf",
+          "additional": false
+        },
+        {
+          "title": "Ryan et al. \"AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators.\" ICLR (2026).",
+          "url": "https://arxiv.org/abs/2512.17267",
+          "local": "阅读材料/papers/L15-AutoMetrics-Approximate-Human-Judgements-with-Automatically-Generated-Evaluators.pdf",
+          "additional": false
+        },
+        {
+          "title": "Zhu et al. \"AutoLibra: Agent Metric Induction from Open-Ended Human Feedback.\" ICLR (2026).",
+          "url": "https://openreview.net/forum?id=4BjGVZ7Bxn",
+          "local": "阅读材料/papers/L15-AutoLibra-Agent-Metric-Induction-from-Open-Ended-Human-Feedback.pdf",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 16,
+      "title": "📺 Guest Lecture: SWE-bench",
+      "date": "Mon Nov 16",
+      "description": "Carlos Jimenez and Alexander Wettig (Anthropic), creators of SWE-bench, on the evolution and future of evaluations for coding capabilities and beyond.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Jimenez et al. \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\" ICLR (2024).",
+          "url": "https://arxiv.org/abs/2310.06770",
+          "local": "阅读材料/papers/L16-SWE-bench-Can-Language-Models-Resolve-Real-World-GitHub-Issues.pdf",
+          "additional": false
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 17,
+      "title": "Agent Safety & Guardrails",
+      "date": "Wed Nov 18",
+      "description": "Privacy risks of tool access, prompt injection (including indirect injection), red-teaming, sandboxing and permission models, output guardrails, liability considerations, responsible deployment, and human-in-the-loop patterns.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Shao et al. \"PrivacyLens: Evaluating Privacy Norm Awareness of LMs in Action.\" NeurIPS D&B (2024).",
+          "url": "https://arxiv.org/abs/2409.00138",
+          "local": "阅读材料/papers/L17-PrivacyLens-Evaluating-Privacy-Norm-Awareness-of-LMs-in-Action.pdf",
+          "additional": false
+        },
+        {
+          "title": "Zhang & Yang. \"Searching for Privacy Risks in LLM Agents via Simulation.\" arXiv (2025).",
+          "url": "https://arxiv.org/abs/2508.10880",
+          "local": "阅读材料/papers/L17-Searching-for-Privacy-Risks-in-LLM-Agents-via-Simulation.pdf",
+          "additional": false
+        },
+        {
+          "title": "Li. \"Agentic LLMs as Powerful Deanonymizers.\" arXiv (2026).",
+          "url": "https://arxiv.org/abs/2601.05918",
+          "local": "阅读材料/papers/L17-Agentic-LLMs-as-Powerful-Deanonymizers.pdf",
+          "additional": false
+        },
+        {
+          "title": "Wen et al. \"Contextualized Privacy Defense for LLM Agents.\" arXiv (2026).",
+          "url": "https://arxiv.org/abs/2603.02983",
+          "local": "阅读材料/papers/L17-Contextualized-Privacy-Defense-for-LLM-Agents.pdf",
+          "additional": true
+        },
+        {
+          "title": "OpenAI. \"Understanding Prompt Injections: A Frontier Security Challenge.\" (2025).",
+          "url": "https://openai.com/index/prompt-injections/",
+          "local": "阅读材料/web/L17-Understanding-Prompt-Injections-A-Frontier-Security-Challenge.html",
+          "additional": true
+        },
+        {
+          "title": "Anthropic. \"Anthropic's Responsible Scaling Policy.\" (2023).",
+          "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+          "local": "阅读材料/web/L17-Anthropic-s-Responsible-Scaling-Policy.html",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 18,
+      "title": "Coding & Software Agents",
+      "date": "Mon Nov 30",
+      "description": "How coding agents work end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple framework in practice, and the future of software development with agents.",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Yang et al. \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering.\" NeurIPS (2024).",
+          "url": "https://arxiv.org/abs/2405.15793",
+          "local": "阅读材料/papers/L18-SWE-agent-Agent-Computer-Interfaces-Enable-Automated-Software-Engineering.pdf",
+          "additional": false
+        },
+        {
+          "title": "Wang et al. \"OpenHands: An Open Platform for AI Software Developers.\" ICLR (2025).",
+          "url": "https://arxiv.org/abs/2407.16741",
+          "local": "阅读材料/papers/L18-OpenHands-An-Open-Platform-for-AI-Software-Developers.pdf",
+          "additional": false
+        },
+        {
+          "title": "Anthropic. \"Claude Code: Best Practices for Agentic Coding.\" (2025).",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+          "local": "阅读材料/web/L18-Claude-Code-Best-Practices-for-Agentic-Coding.html",
+          "additional": true
+        },
+        {
+          "title": "Young. \"Effective Harnesses for Long-Running Agents.\" Anthropic (2025).",
+          "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+          "local": "阅读材料/web/L18-Effective-Harnesses-for-Long-Running-Agents.html",
+          "additional": true
+        }
+      ],
+      "code": []
+    },
+    {
+      "number": 19,
+      "title": "Proactive Agents",
+      "date": "Wed Dec 2",
+      "description": "From reactive to proactive agents: General User Models (GUM), Next Action Prediction, open-source proactive personal agents, privacy and trust implications, and when agents should initiate vs. wait (mixed initiative).",
+      "slides": [],
+      "readings": [
+        {
+          "title": "Shaikh et al. \"Creating General User Models from Computer Use.\" UIST (2025).",
+          "url": "https://arxiv.org/abs/2505.10831",
+          "local": "阅读材料/papers/L19-Creating-General-User-Models-from-Computer-Use.pdf",
+          "additional": false
+        },
+        {
+          "title": "Shaikh et al. \"Learning Next Action Predictors from Human-Computer Interaction.\" arXiv (2026).",
+          "url": "https://arxiv.org/abs/2603.05923",
+          "local": "阅读材料/papers/L19-Learning-Next-Action-Predictors-from-Human-Computer-Interaction.pdf",
+          "additional": true
+        },
+        {
+          "title": "Steinberger. \"OpenClaw: Open-source proactive AI agent.\" (2025).",
+          "url": "https://github.com/openclaw/openclaw",
+          "local": "阅读材料/web/L19-OpenClaw-Open-source-proactive-AI-agent.html",
+          "additional": true
+        }
+      ],
+      "code": []
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+      "local": "阅读材料/slides/lecture01.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/",
+      "local": "阅读材料/web/L01-The-Shift-from-Models-to-Compound-AI-Systems-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-02"
+    },
+    {
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "local": "阅读材料/web/L01-LLM-Powered-Autonomous-Agents-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-02"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.01502",
+      "local": "阅读材料/papers/L01-AI-Agents-That-Matter.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-02"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture02.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "Edge: NET::ERR_CERT_AUTHORITY_INVALID (2026-11-03)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "local": "阅读材料/papers/L02-Attention-Is-All-You-Need.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_on": "2026-11-03",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2006.16236",
+      "local": "阅读材料/papers/L02-Transformers-are-RNNs-Fast-Autoregressive-Transformers-with-Linear-Attention.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_on": "2026-11-03",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "local": "阅读材料/web/L02-Effective-Context-Engineering-for-AI-Agents-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "resolved_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "downloaded_on": "2026-11-03",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture03.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12005 milliseconds with 688128 out of 3742107 bytes received"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2005.11401",
+      "local": "阅读材料/papers/L03-Retrieval-Augmented-Generation-for-Knowledge-Intensive-NLP-Tasks.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2004.04906",
+      "local": "阅读材料/papers/L03-Dense-Passage-Retrieval-for-Open-Domain-Question-Answering.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4002 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2004.12832",
+      "local": "阅读材料/papers/L03-ColBERT-Efficient-and-Effective-Passage-Search-via-Contextualized-Late-Interaction-over-BERT.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
+      "local": "阅读材料/slides/lecture04.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-07"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.04761",
+      "local": "阅读材料/papers/L04-Toolformer-Language-Models-Can-Teach-Themselves-to-Use-Tools.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-07"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.15334",
+      "local": "阅读材料/papers/L04-Gorilla-Large-Language-Model-Connected-with-Massive-APIs.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-07"
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18",
+      "local": "阅读材料/web/L04-Model-Context-Protocol-Specification-2025-06-18-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "downloaded_via": "Microsoft Edge",
+      "downloaded_on": "2026-11-07"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture05.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12006 milliseconds with 0 out of 14413415 bytes received"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.03714",
+      "local": "阅读材料/papers/L05-DSPy-Compiling-Declarative-Language-Model-Calls-into-Self-Improving-Pipelines.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4005 ms: Timeout was reached"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "local": "阅读材料/web/L05-LangGraph-Overview.html",
+      "kind": "html",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12006 milliseconds with 0 bytes received"
+    },
+    {
+      "url": "https://arena.ai/blog/coding-agents-harness-tax",
+      "local": "阅读材料/web/L05-HarnessTax-How-Much-Does-the-Harness-Matter-for-Coding-Agents.html",
+      "kind": "html",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arena.ai port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf",
+      "local": "阅读材料/slides/lecture06.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.03629",
+      "local": "阅读材料/papers/L06-ReAct-Synergizing-Reasoning-and-Acting-in-Language-Models.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "title": "Yao et al. \"ReAct: Synergizing Reasoning and Acting in Language Models.\" ICLR (2023).",
+      "additional": false,
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "local": "阅读材料/web/L06-Building-Effective-AI-Agents-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "title": "Schluntz & Zhang. \"Building Effective AI Agents.\" Anthropic (2024).",
+      "additional": false,
+      "previous_local": "阅读材料/web/L06-Building-Effective-AI-Agents.html",
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge",
+      "resolved_url": "https://www.anthropic.com/research/building-effective-agents",
+      "format": "网页，全部",
+      "resources": "阅读材料/web/L06-Building-Effective-AI-Agents-Edge_files"
+    },
+    {
+      "url": "https://www.langchain.com/blog/context-engineering-for-agents",
+      "local": "阅读材料/web/L06-Context-Engineering-Edge.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": "",
+      "title": "LangChain. \"Context Engineering.\" LangChain Blog (2025).",
+      "additional": false,
+      "previous_local": "阅读材料/web/L06-Context-Engineering.html",
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge",
+      "format": "网页，全部",
+      "resources": "阅读材料/web/L06-Context-Engineering-Edge_files"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.11366",
+      "local": "阅读材料/papers/L06-Reflexion-Language-Agents-with-Verbal-Reinforcement-Learning.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "title": "Shinn et al. \"Reflexion: Language Agents with Verbal Reinforcement Learning.\" NeurIPS (2023).",
+      "additional": true,
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.01030",
+      "local": "阅读材料/papers/L06-Executable-Code-Actions-Elicit-Better-LLM-Agents.pdf",
+      "kind": "pdf",
+      "downloaded": true,
+      "error": "",
+      "title": "Wang et al. \"Executable Code Actions Elicit Better LLM Agents.\" ICML (2024).",
+      "additional": true,
+      "downloaded_on": "2026-11-08",
+      "downloaded_via": "Microsoft Edge"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture07.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12006 milliseconds with 16384 out of 21846259 bytes received"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2309.02427",
+      "local": "阅读材料/papers/L07-Cognitive-Architectures-for-Language-Agents.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.08560",
+      "local": "阅读材料/papers/L07-MemGPT-Towards-LLMs-as-Operating-Systems.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4002 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.03442",
+      "local": "阅读材料/papers/L07-Generative-Agents-Interactive-Simulacra-of-Human-Behavior.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture08.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12003 milliseconds with 507904 out of 25841933 bytes received"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.08155",
+      "local": "阅读材料/papers/L08-AutoGen-Enabling-Next-Gen-LLM-Applications-via-Multi-Agent-Conversation.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4002 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.13657",
+      "local": "阅读材料/papers/L08-Why-Do-Multi-Agent-LLM-Systems-Fail.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.08296",
+      "local": "阅读材料/papers/L08-Towards-a-Science-of-Scaling-Agent-Systems.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture09.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture09.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Operation timed out after 12002 milliseconds with 0 out of 22801606 bytes received"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.19457",
+      "local": "阅读材料/papers/L09-GEPA-Reflective-Prompt-Evolution-Can-Outperform-Reinforcement-Learning.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4004 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2406.11695",
+      "local": "阅读材料/papers/L09-Optimizing-Instructions-and-Demonstrations-for-Multi-Stage-Language-Model-Programs.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4001 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.03300",
+      "local": "阅读材料/papers/L09-DeepSeekMath-Pushing-the-Limits-of-Mathematical-Reasoning-in-Open-Language-Models.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4001 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture10.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) SSL connection timeout"
+    },
+    {
+      "url": "https://www.tbench.ai/",
+      "local": "阅读材料/web/L10-Terminal-Bench-project-site-leaderboard-tasks-and-harness.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.11868",
+      "local": "阅读材料/papers/L10-Terminal-Bench-Benchmarking-Agents-on-Hard-Realistic-Tasks-in-Command-Line-Interfaces.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4006 ms: Timeout was reached"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf",
+      "local": "阅读材料/slides/cs329z-2026-lecture11.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) SSL connection timeout"
+    },
+    {
+      "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/",
+      "local": "阅读材料/web/L11-Data-Flywheels-for-LLM-Applications.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://aclanthology.org/2024.emnlp-main.54.pdf",
+      "local": "阅读材料/papers/L11-Large-Language-Models-for-Data-Annotation-and-Synthesis-A-Survey.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) SSL connection timeout"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.21798",
+      "local": "阅读材料/papers/L12-SWE-smith-Scaling-Data-for-Software-Engineering-Agents.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.12272",
+      "local": "阅读材料/papers/L12-Who-Validates-the-Validators-Aligning-LLM-Assisted-Evaluation-with-Human-Preferences.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4000 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.11206",
+      "local": "阅读材料/papers/L12-LIMA-Less-Is-More-for-Alignment.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4001 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.02825",
+      "local": "阅读材料/papers/L13-Establishing-Best-Practices-for-Building-Rigorous-Agentic-Benchmarks.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4001 ms: Timeout was reached"
+    },
+    {
+      "url": "https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/",
+      "local": "阅读材料/web/L13-How-to-Build-Good-Language-Modeling-Benchmarks.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.14992",
+      "local": "阅读材料/papers/L13-tinyBenchmarks-Evaluating-LLMs-with-Fewer-Examples.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4002 ms: Timeout was reached"
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "local": "阅读材料/web/L15-Demystifying-Evals-for-AI-Agents.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.05685",
+      "local": "阅读材料/papers/L15-Judging-LLM-as-a-Judge-with-MT-Bench-and-Chatbot-Arena.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4005 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.17267",
+      "local": "阅读材料/papers/L15-AutoMetrics-Approximate-Human-Judgements-with-Automatically-Generated-Evaluators.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4005 ms: Timeout was reached"
+    },
+    {
+      "url": "https://openreview.net/pdf?id=4BjGVZ7Bxn",
+      "local": "阅读材料/papers/L15-AutoLibra-Agent-Metric-Induction-from-Open-Ended-Human-Feedback.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (56) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.06770",
+      "local": "阅读材料/papers/L16-SWE-bench-Can-Language-Models-Resolve-Real-World-GitHub-Issues.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4005 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2409.00138",
+      "local": "阅读材料/papers/L17-PrivacyLens-Evaluating-Privacy-Norm-Awareness-of-LMs-in-Action.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4004 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2508.10880",
+      "local": "阅读材料/papers/L17-Searching-for-Privacy-Risks-in-LLM-Agents-via-Simulation.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.05918",
+      "local": "阅读材料/papers/L17-Agentic-LLMs-as-Powerful-Deanonymizers.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4004 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.02983",
+      "local": "阅读材料/papers/L17-Contextualized-Privacy-Defense-for-LLM-Agents.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4005 ms: Timeout was reached"
+    },
+    {
+      "url": "https://openai.com/index/prompt-injections/",
+      "local": "阅读材料/web/L17-Understanding-Prompt-Injections-A-Frontier-Security-Challenge.html",
+      "kind": "html",
+      "downloaded": false,
+      "error": "curl: (56) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+      "local": "阅读材料/web/L17-Anthropic-s-Responsible-Scaling-Policy.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.15793",
+      "local": "阅读材料/papers/L18-SWE-agent-Agent-Computer-Interfaces-Enable-Automated-Software-Engineering.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.16741",
+      "local": "阅读材料/papers/L18-OpenHands-An-Open-Platform-for-AI-Software-Developers.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4004 ms: Timeout was reached"
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "local": "阅读材料/web/L18-Claude-Code-Best-Practices-for-Agentic-Coding.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "local": "阅读材料/web/L18-Effective-Harnesses-for-Long-Running-Agents.html",
+      "kind": "html",
+      "downloaded": true,
+      "error": ""
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.10831",
+      "local": "阅读材料/papers/L19-Creating-General-User-Models-from-Computer-Use.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4004 ms: Timeout was reached"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.05923",
+      "local": "阅读材料/papers/L19-Learning-Next-Action-Predictors-from-Human-Computer-Interaction.pdf",
+      "kind": "pdf",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to arxiv.org port 443 after 4003 ms: Timeout was reached"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw",
+      "local": "阅读材料/web/L19-OpenClaw-Open-source-proactive-AI-agent.html",
+      "kind": "html",
+      "downloaded": false,
+      "error": "curl: (28) Failed to connect to github.com port 443 after 4003 ms: Timeout was reached"
+    }
+  ],
+  "last_updated": "2026-11-08"
+}

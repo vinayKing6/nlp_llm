@@ -1,0 +1,220 @@
+table.col-2 td {
+  width: 50%;
+  border-top: 0;
+}
+
+img.stretch-center {
+    min-width: 100%;
+}
+
+img.stretch-75 {
+    width: 75%;
+}
+
+.img-wrapper-center {
+    text-align: center;
+}
+
+p.center {
+  text-align: center;
+}
+
+.author-affiliation-mark {
+  color: rgba(0, 0, 0, 0.24);
+}
+
+sup.author-affiliation-mark {
+  font-size: 0.65em;
+  margin-left: 0.08em;
+}
+
+.post-affiliations {
+  margin-top: 0.25em;
+  font-size: 0.85em;
+}
+
+.cuda-mlx-results-table table {
+  font-size: 0.95rem;
+}
+
+.cuda-mlx-fig-caption {
+  margin: 0.6em auto 1.6em;
+  max-width: 45em;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  text-align: center;
+  font-style: italic;
+  color: #444;
+}
+
+.post-code-compact pre,
+.post-code-compact pre code,
+.post-code-compact .highlight .p {
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+.post-code-compact pre {
+  padding: 0.85em 1em;
+  border-left: 3px solid #6c8ebf;
+  background-color: #f5f7fb;
+}
+
+.post-appendix {
+  margin-top: 2em;
+  padding: 1.2em 1.4em;
+  border: 1px solid #cbdcf5;
+  border-left: 4px solid #5278b8;
+  border-radius: 8px;
+  background-color: #f2f7ff;
+  font-size: 0.88rem;
+}
+
+.post-appendix h2 {
+  margin-top: 0;
+  color: #31588f;
+  font-size: 1.15rem;
+}
+
+.post-appendix pre,
+.post-appendix pre code,
+.post-appendix .highlight .p {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.post-appendix pre {
+  padding: 0.75em 1em;
+}
+
+.language-bibtex pre,
+.language-bibtex pre code,
+.language-bibtex .highlight .p {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.language-bibtex pre {
+  padding: 1em 1.1em;
+}
+
+/*
+Styles for home page logo and nav
+*/
+
+.bair-logo {
+    width: 90%;
+}
+
+.bair-blog-site-nav {
+    margin-top: 30px;
+}
+
+@media screen and (min-width: 32em){
+    .bair-logo {
+        width: 57%;
+    }
+    .site-nav.bair-blog-site-nav {
+        margin-top:-30px;
+    }
+}
+
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.25%; /* 16:9 */
+	padding-top: 25px;
+	height: 0;
+}
+
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+
+
+
+/*
+ * Daniel Seita: added by following:
+ * https://stackoverflow.com/questions/54633409/how-to-align-images-horizontally-side-by-side-with-captions-underneath
+ * For Sudeep's post (Nov 2019) with horizontally aligned figures and figure captions.
+ */
+
+.containerWide {
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+}
+
+.photosWide {
+   display:flex;
+   justify-content:center;
+   flex-direction: column;
+   flex-grow: 1;
+}
+
+.imageWide {
+    display: block;
+    width: 98%;
+}
+
+.wordWide {
+    display:block;
+    width: 98%;
+    text-align:center;
+}
+
+/*
+ * Anastasios: Create a figure which is half-width on desktop but not on mobile.
+ *
+ */
+.halffigure{
+    padding: 2em;
+}
+@media only screen and (max-width: 1000px) {
+    .halffigure{
+        margin-bottom: 2em;
+        padding-bottom: 2em;
+        border-bottom: 20px;
+    }
+}
+@media only screen and (min-width: 1000px) {
+    .halffigure {
+        width: 45%;
+        vertical-align: right;
+        float:right;
+    }
+}
+
+
+
+/*
+ * Daniel Seita: added for Ashvin Nair's AWAC post.
+ */
+.vertical-line-170p {
+    display: inline-block;
+    border-left: 1px solid #ccc;
+    margin: 0 10px;
+    height: 170px;
+}
+
+/* Suppress "View on alphaXiv" badges injected by browser extensions / userscripts */
+a[href*="alphaxiv.org"],
+a[href*="alphaXiv"],
+[class*="alphaxiv"],
+[class*="alphaXiv"],
+[class*="AlphaXiv"],
+[id*="alphaxiv"],
+[id*="alphaXiv"],
+[data-alphaxiv],
+img[src*="alphaxiv"],
+button[aria-label*="alphaXiv" i],
+a[title*="alphaXiv" i],
+a[aria-label*="alphaXiv" i] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

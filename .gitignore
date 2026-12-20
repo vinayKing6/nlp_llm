@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Local workspace / IDE / caches
+.workbuddy/
+.trash/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Large third-party / nested git repositories
+agent/project/
+知识点/RecommenderSystem/
+知识点/vector_search/faiss/faiss-code/
+
+# Private / personal files
+简历/
+agent/求职/

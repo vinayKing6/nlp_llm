@@ -4,39 +4,94 @@
     "type": "split",
     "children": [
       {
-        "id": "a5af27d498aa450d",
+        "id": "f550a6460c1c0747",
         "type": "tabs",
         "children": [
           {
-            "id": "6f2db0263e20132f",
+            "id": "2c908de66ee61202",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
+                "file": "agent/roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec4 Backpropagation and Neural Network Basics"
+              "title": "roadmap"
             }
           },
           {
-            "id": "8f156d0f2fb31b52",
+            "id": "51f6c83ecc4b94f1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "project/minimind.md",
+                "file": "paper/notes/Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "minimind"
+              "title": "Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations"
+            }
+          },
+          {
+            "id": "b4d0fb01a1ffc929",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "paper/notes/Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs"
+            }
+          },
+          {
+            "id": "9403ab1712ecf38e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "paper/notes/Product Quantization for Nearest Neighbor Search.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Product Quantization for Nearest Neighbor Search"
+            }
+          },
+          {
+            "id": "490bbdcc4a114e65",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "知识点/vector_search/faiss/Faiss 核心源码零基础精读：HNSW 与 IVF-PQ 全链路.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Faiss 核心源码零基础精读：HNSW 与 IVF-PQ 全链路"
+            }
+          },
+          {
+            "id": "9c47bb195151b13b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "paper/notes/Attention Is All You Need.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Attention Is All You Need"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -56,7 +111,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -93,7 +150,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267.50271224975586
+    "width": 326.6775779724121
   },
   "right": {
     "id": "1899fdcc80948f88",
@@ -109,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf",
+                "file": "agent/roadmap.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +176,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "cs224n-2026-lecture03-neuralnets 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -128,6 +185,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "agent/roadmap.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -170,13 +228,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "project/minimind.md",
+                "file": "agent/roadmap.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "minimind 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -184,7 +242,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 220.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,44 +256,53 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "4cf6ef0fb2c98171",
+  "active": "2c908de66ee61202",
   "lastOpenFiles": [
-    "stanford_cs224N/Lec4 Backpropagation and Neural Network Basics.md",
-    "project/minimind.md",
-    "未命名",
-    "stanford_cs224N/Introduction.md",
-    "stanford_cs224N/阅读材料/slides/cs224n-2019-notes03-neuralnets.pdf",
-    "大模型面经.md",
-    "stanford_cs224N/Lec3 Python Review.md",
-    "stanford_cs224N/Lec2 Word Vectors.md",
-    "stanford_cs224N/阅读材料/slides/cs224n-2026-lecture03-neuralnets.pdf",
-    "images/Pasted image 20260814194010.png",
-    "images/Pasted image 20260814194000.png",
-    "images/Pasted image 20260814193950.png",
-    "images/Pasted image 20260814193940.png",
-    "images/Pasted image 20260814193930.png",
-    "images/Pasted image 20260814193920.png",
-    "images/Pasted image 20260814193910.png",
-    "images/Pasted image 20260814193900.png",
-    "images/Pasted image 20260814193850.png",
-    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf",
-    "images/Pasted image 20260814193840.png",
-    "stanford_cs224N/斯坦福CS224N学习日志.md",
-    "textbook/speech_and_language_processing.pdf",
-    "大模型知识点&学习路线.md",
-    "多模态面经.md",
-    "project",
-    "多模态知识点&学习路径.md",
-    "知识点总结.md",
-    "RoadMap.canvas",
-    "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf",
-    "stanford_cs224N/Lec1 History of NLP.md",
-    "学习日志",
-    "stanford_cs224N/阅读材料/slides/review-differential-calculus.pdf.crdownload",
-    "stanford_cs224N/阅读材料/slides/gradient-notes.pdf.crdownload",
-    "stanford_cs224N/assignments/Assignment1/HW1 Exploring Word Vectors.md",
-    "6.pdf.md",
-    "stanford_cs224N/assignments/Assignment1/README.md",
-    "欢迎.md"
+    "recsys/roadmap.md",
+    "知识点/RecommenderSystem/Slides/02_Retrieval_11.pdf",
+    "知识点/RecommenderSystem/Slides/02_Retrieval_12.pdf",
+    "知识点/vector_search/faiss/向量检索实战报告：Faiss、hnswlib 与 Qdrant 评测.md",
+    "paper/notes/Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations.md",
+    "paper/notes/Mixed Negative Sampling for Learning Two-tower Neural Networks in Recommendations.md",
+    "paper/notes/Product Quantization for Nearest Neighbor Search.md",
+    "知识点/vector_search/faiss/Faiss 核心源码零基础精读：HNSW 与 IVF-PQ 全链路.md",
+    "paper/notes/Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs.md",
+    "知识点/RecommenderSystem/Notes/02_Retrieval_06-09_双塔模型.md",
+    "知识点/RecommenderSystem/Notes/02_Retrieval_03_基于用户的协同过滤UserCF.md",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectImpl.cuh",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatT512.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatT2048.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatT1024.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatF512.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatF2048.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloatF1024.cu",
+    "知识点/vector_search/faiss/faiss-code/faiss/gpu/utils/warpselect/WarpSelectFloat64.cu",
+    "知识点/vector_search/faiss/faiss-code/contrib/e_means/figure/readme_figure_v6.png",
+    "知识点/vector_search/faiss/faiss-code/contrib/e_means/figure/emeans-wordmark-framed.png",
+    "知识点/vector_search/faiss/faiss-code/faiss/docs/svs_binary_size_comparison.md",
+    "知识点/vector_search/faiss/faiss-code/faiss/docs/simd_dynamic_dispatch.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/torch/README.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/README.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/10_distributed.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/09_disk_cache.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/08_multigpu.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/07_compressed.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/06_gpu.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/05_threads.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/04_simd.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/03_pruned.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/02_cpp.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/optimal_kmeans/01_reference.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/e_means/ivf_flat.md",
+    "知识点/vector_search/faiss/faiss-code/contrib/e_means/README.md",
+    "知识点/vector_search/faiss/faiss/contrib/e_means/figure/emeans-wordmark-framed.png",
+    "知识点/vector_search/faiss/faiss/contrib/e_means/figure/readme_figure_v6.png",
+    "知识点/vector_search/faiss/images/qdrant_filtered_concurrency.png",
+    "知识点/vector_search/faiss/images/hnswlib_analysis.png",
+    "知识点/vector_search/faiss/images/faiss_recall_latency.png",
+    "知识点/vector_search/faiss/images/faiss_memory_compare.png",
+    "paper/images/product-quantization/04-ivfadc-vs-flann.png",
+    "paper/images/product-quantization/03-sift-gist-recall-comparison.png",
+    "RoadMap.canvas"
   ]
 }
